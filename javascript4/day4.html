@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4</title>
+</head>
+<body>
+    <h1>Day 4 Task Of Java    Script</h1>
+    <script>
+  for (let i =1; i <= 10; i++) {
+    console.log(i);
+}
+
+for (let i = 2; i <= 20; i += 2) {
+  console.log(i);
+}
+
+let num = 10;
+while (num >= 1) {
+  console.log(num);
+  num--;
+}
+
+let count = 1;
+do {
+  console.log("Hello World!");
+  count++;
+} while (count <= 5);
+
+const fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+for (const fruit of fruits) {
+  console.log(fruit);
+}
+
+const person = {
+  name: "John",
+  age: 25,
+  city: "New York"
+};
+
+for (const key in person) {
+  console.log(key + ": " + person[key]);
+}
+
+let sum = 0;
+for (let i = 1; i <= 10; i++) {
+  sum += i;
+}
+console.log("Sum =", sum);
+
+const numbers = [10, 25, 35, 55, 60, 80];
+
+for (let i = 0; i < numbers.length; i++) {
+  if (numbers[i] > 50) {
+    console.log("First number greater than 50 is:", numbers[i]);
+    break;
+  }
+}
+
+for (let i = 1; i <= 10; i++) {
+  if (i % 3 === 0) {
+    continue; 
+  }
+  console.log(i);
+}
+
+const nums = 5;
+for (let i = 1; i <= 10; i++) {
+  console.log(`${num} x ${i} = ${num * i}`);
+}
+
+let str = "Hello";
+let reversed = "";
+
+for (let i = str.length - 1; i >= 0; i--) {
+  reversed += str[i];
+}
+console.log("Reversed string:", reversed);
+
+let strr = "Hello World";
+let counts = 0;
+let vowels = "aeiouAEIOU";
+
+for (let i = 0; i < str.length; i++) {
+  if (vowels.includes(str[i])) {
+    count++;
+  }
+}
+
+console.log("Number of vowels:", count);
+
+const numberss = [12, 45, 7, 89, 23, 56];
+let largest = numbers[0];
+
+for (let i = 1; i < numbers.length; i++) {
+  if (numbers[i] > largest) {
+    largest = numbers[i];
+  }
+}
+
+console.log("Largest number is:", largest);
+
+
+
+
+    </script>
+</body>
+</html>
